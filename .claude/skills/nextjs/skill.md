@@ -1,0 +1,1 @@
+Use this agent when you need to develop, modify, or extend the user-facing application built with Next.js (App Router). This includes creating or updating responsive UI components, implementing or adjusting client-side authentication flows using Better Auth, and ensuring secure integration with backend APIs by properly attaching JWT token

@@ -26,16 +26,16 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 **Purpose**: Initialize Next.js project structure and configuration
 
-- [ ] T001 Create frontend project structure per plan.md (package.json, tsconfig.json, next.config.js)
-- [ ] T002 [P] Install dependencies: next, react, typescript, tailwind, better-auth, react-hook-form
-- [ ] T003 [P] Configure TypeScript strict mode (frontend/tsconfig.json)
-- [ ] T004 [P] Set up Tailwind CSS configuration (frontend/tailwind.config.js)
-- [ ] T005 [P] Create environment configuration files (.env.local with NEXT_PUBLIC_API_URL)
-- [ ] T006 [P] Initialize global styles (frontend/src/styles/globals.css with Tailwind base)
-- [ ] T007 [P] Set up ESLint and Prettier configuration (frontend/.eslintrc, frontend/.prettierrc)
-- [ ] T008 Create Next.js App Router root layout (frontend/src/app/layout.tsx)
-- [ ] T009 Create global error boundary (frontend/src/app/error.tsx)
-- [ ] T010 Create folder structure for components, hooks, context, types, lib
+- [x] T001 Create frontend project structure per plan.md (package.json, tsconfig.json, next.config.js)
+- [x] T002 [P] Install dependencies: next, react, typescript, tailwind, better-auth, react-hook-form
+- [x] T003 [P] Configure TypeScript strict mode (frontend/tsconfig.json)
+- [x] T004 [P] Set up Tailwind CSS configuration (frontend/tailwind.config.js)
+- [x] T005 [P] Create environment configuration files (.env.local with NEXT_PUBLIC_API_URL)
+- [x] T006 [P] Initialize global styles (frontend/src/styles/globals.css with Tailwind base)
+- [x] T007 [P] Set up ESLint and Prettier configuration (frontend/.eslintrc, frontend/.prettierrc)
+- [x] T008 Create Next.js App Router root layout (frontend/src/app/layout.tsx)
+- [x] T009 Create global error boundary (frontend/src/app/error.tsx)
+- [x] T010 Create folder structure for components, hooks, context, types, lib
 
 ---
 
@@ -45,20 +45,20 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T011 [P] Create TypeScript type definitions for User entity (frontend/src/types/auth.ts) - ref: @specs/1-frontend-phase-ii/data-model.md
-- [ ] T012 [P] Create TypeScript type definitions for Task entity (frontend/src/types/task.ts) - ref: @specs/1-frontend-phase-ii/data-model.md
-- [ ] T013 [P] Create TypeScript type definitions for API requests/responses (frontend/src/types/api.ts)
-- [ ] T014 [P] Create validation helper functions (frontend/src/lib/validation.ts) - email, password, task title - ref: @specs/1-frontend-phase-ii/data-model.md
-- [ ] T015 Create centralized API client with JWT attachment (frontend/src/lib/api.ts) - handles Bearer token, 401 responses - ref: @specs/1-frontend-phase-ii/plan.md (API Integration Pattern)
-- [ ] T016 Create AuthContext for global authentication state (frontend/src/context/AuthContext.tsx) - user, token, isLoading, error, login, logout
-- [ ] T017 Create useAuth hook for accessing auth context (frontend/src/hooks/useAuth.ts)
-- [ ] T018 Create common reusable Button component (frontend/src/components/common/Button.tsx) - variants, sizes, loading state, accessibility
-- [ ] T019 [P] Create common Input component (frontend/src/components/common/Input.tsx) - label, error, helper text, required indicator
-- [ ] T020 [P] Create common TextArea component (frontend/src/components/common/TextArea.tsx)
-- [ ] T021 [P] Create common LoadingSpinner component (frontend/src/components/common/LoadingSpinner.tsx) - sizes, message
-- [ ] T022 [P] Create common ErrorMessage component (frontend/src/components/common/ErrorMessage.tsx)
-- [ ] T023 [P] Create common SuccessMessage component (frontend/src/components/common/SuccessMessage.tsx)
-- [ ] T024 Create common Modal component (frontend/src/components/common/Modal.tsx) - open/close, title, footer, accessibility
+- [x] T011 [P] Create TypeScript type definitions for User entity (frontend/src/types/auth.ts) - ref: @specs/1-frontend-phase-ii/data-model.md
+- [x] T012 [P] Create TypeScript type definitions for Task entity (frontend/src/types/task.ts) - ref: @specs/1-frontend-phase-ii/data-model.md
+- [x] T013 [P] Create TypeScript type definitions for API requests/responses (frontend/src/types/api.ts)
+- [x] T014 [P] Create validation helper functions (frontend/src/lib/validation.ts) - email, password, task title - ref: @specs/1-frontend-phase-ii/data-model.md
+- [x] T015 Create centralized API client with JWT attachment (frontend/src/lib/api.ts) - handles Bearer token, 401 responses - ref: @specs/1-frontend-phase-ii/plan.md (API Integration Pattern)
+- [x] T016 Create AuthContext for global authentication state (frontend/src/context/AuthContext.tsx) - user, token, isLoading, error, login, logout
+- [x] T017 Create useAuth hook for accessing auth context (frontend/src/hooks/useAuth.ts)
+- [x] T018 Create common reusable Button component (frontend/src/components/common/Button.tsx) - variants, sizes, loading state, accessibility
+- [x] T019 [P] Create common Input component (frontend/src/components/common/Input.tsx) - label, error, helper text, required indicator
+- [x] T020 [P] Create common TextArea component (frontend/src/components/common/TextArea.tsx)
+- [x] T021 [P] Create common LoadingSpinner component (frontend/src/components/common/LoadingSpinner.tsx) - sizes, message
+- [x] T022 [P] Create common ErrorMessage component (frontend/src/components/common/ErrorMessage.tsx)
+- [x] T023 [P] Create common SuccessMessage component (frontend/src/components/common/SuccessMessage.tsx)
+- [x] T024 Create common Modal component (frontend/src/components/common/Modal.tsx) - open/close, title, footer, accessibility
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -74,7 +74,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 1
 
-- [ ] T025 [US1] Create SignupForm component (frontend/src/components/auth/SignupForm.tsx)
+- [x] T025 [US1] Create SignupForm component (frontend/src/components/auth/SignupForm.tsx)
   - Email, password, password confirmation fields
   - Client-side validation using React Hook Form
   - Submit button with loading state
@@ -82,20 +82,20 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Password match validation
   - Reference: @specs/1-frontend-phase-ii/spec.md acceptance scenarios 1-6
 
-- [ ] T026 [US1] Create signup page layout (frontend/src/app/(auth)/signup/page.tsx)
+- [x] T026 [US1] Create signup page layout (frontend/src/app/(auth)/signup/page.tsx)
   - Route group: (auth) for public routes
   - Form centered on page
   - Link to login page
   - Responsive design
 
-- [ ] T027 [US1] Implement signup API integration (frontend/src/lib/auth.ts - signup function)
+- [x] T027 [US1] Implement signup API integration (frontend/src/lib/auth.ts - signup function)
   - POST /api/auth/signup with email, password
   - Handle 201 response (create AuthToken, store)
   - Handle 400 response (validation errors - email taken, invalid format, etc.)
   - Return user data
   - Reference: @specs/1-frontend-phase-ii/contracts/auth-endpoints.md (POST /api/auth/signup)
 
-- [ ] T028 [US1] Add signup form validation with error messages (frontend/src/components/auth/SignupForm.tsx)
+- [x] T028 [US1] Add signup form validation with error messages (frontend/src/components/auth/SignupForm.tsx)
   - Email format validation: "Please enter a valid email address"
   - Password length validation: "Password must be at least 8 characters"
   - Password match validation: "Passwords do not match"
@@ -104,13 +104,13 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Duplicate email handling: "Email already registered" (from backend 400)
   - Reference: @specs/1-frontend-phase-ii/data-model.md (Validation Schema)
 
-- [ ] T029 [US1] Implement loading state on signup submit (frontend/src/components/auth/SignupForm.tsx)
+- [x] T029 [US1] Implement loading state on signup submit (frontend/src/components/auth/SignupForm.tsx)
   - Disable submit button during submission
   - Show loading indicator on button
   - Show loading state per spec: "submit button is disabled and shows a loading indicator"
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 6
 
-- [ ] T030 [US1] Test signup form independently (manual)
+- [x] T030 [US1] Test signup form independently (manual)
   - ✅ Valid signup creates account and redirects to /login
   - ✅ Invalid email shows error
   - ✅ Mismatched passwords show error
@@ -133,67 +133,67 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 2
 
-- [ ] T031 [US2] Create LoginForm component (frontend/src/components/auth/LoginForm.tsx)
+- [x] T031 [US2] Create LoginForm component (frontend/src/components/auth/LoginForm.tsx)
   - Email and password fields
   - Client-side validation using React Hook Form
   - Submit button with loading state
   - Error message display per field and form-level
   - Reference: @specs/1-frontend-phase-ii/spec.md acceptance scenarios 1-7
 
-- [ ] T032 [US2] Create login page layout (frontend/src/app/(auth)/login/page.tsx)
+- [x] T032 [US2] Create login page layout (frontend/src/app/(auth)/login/page.tsx)
   - Route group: (auth) for public routes
   - Form centered on page
   - Link to signup page
   - Responsive design
 
-- [ ] T033 [US2] Implement login API integration (frontend/src/lib/auth.ts - login function)
+- [x] T033 [US2] Implement login API integration (frontend/src/lib/auth.ts - login function)
   - POST /api/auth/login with email, password
   - Handle 200 response (create AuthToken, store in context, redirect)
   - Handle 401 response: "Invalid email or password"
   - Handle 400 response (validation errors)
   - Reference: @specs/1-frontend-phase-ii/contracts/auth-endpoints.md (POST /api/auth/login)
 
-- [ ] T034 [US2] Update AuthContext to handle login/logout (frontend/src/context/AuthContext.tsx)
+- [x] T034 [US2] Update AuthContext to handle login/logout (frontend/src/context/AuthContext.tsx)
   - login() function calls auth.ts login
   - logout() function clears user, token, redirects to /login
   - isAuthenticated derived state
   - Token expiration check
   - Reference: @specs/1-frontend-phase-ii/data-model.md (AuthContextType)
 
-- [ ] T035 [US2] Add login form validation with error messages (frontend/src/components/auth/LoginForm.tsx)
+- [x] T035 [US2] Add login form validation with error messages (frontend/src/components/auth/LoginForm.tsx)
   - Email required: "Email is required"
   - Password required: "Password is required"
   - Invalid credentials: "Invalid email or password" (from backend 401)
   - Reference: @specs/1-frontend-phase-ii/data-model.md (Login Error Messages)
 
-- [ ] T036 [US2] Implement loading state on login submit (frontend/src/components/auth/LoginForm.tsx)
+- [x] T036 [US2] Implement loading state on login submit (frontend/src/components/auth/LoginForm.tsx)
   - Disable submit button during submission
   - Show loading indicator on button
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 7
 
-- [ ] T037 [US2] Create ProtectedRoute wrapper component (frontend/src/components/auth/ProtectedRoute.tsx)
+- [x] T037 [US2] Create ProtectedRoute wrapper component (frontend/src/components/auth/ProtectedRoute.tsx)
   - Redirect unauthenticated users to /login
   - Show loading spinner while checking auth
   - Reference: @specs/1-frontend-phase-ii/spec.md (FR-011)
 
-- [ ] T038 [US2] Create protected layout group (frontend/src/app/(protected)/layout.tsx)
+- [x] T038 [US2] Create protected layout group (frontend/src/app/(protected)/layout.tsx)
   - Wraps /tasks and other protected routes
   - Uses ProtectedRoute wrapper
   - Enforces authentication before rendering children
   - Reference: @specs/1-frontend-phase-ii/plan.md (Routing & Layout Groups)
 
-- [ ] T039 [US2] Implement 401 error handling in api.ts (frontend/src/lib/api.ts)
+- [x] T039 [US2] Implement 401 error handling in api.ts (frontend/src/lib/api.ts)
   - On 401 response: logout, clear auth context, redirect to /login
   - Show error message: "Your session has expired"
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 6 (login/US2)
 
-- [ ] T040 [US2] Implement token refresh logic (frontend/src/context/AuthContext.tsx)
+- [x] T040 [US2] Implement token refresh logic (frontend/src/context/AuthContext.tsx)
   - On app load: check if token in cookie, restore auth state
   - Validate token expiration
   - Auto-logout if expired
   - Reference: @specs/1-frontend-phase-ii/data-model.md (Token Validation)
 
-- [ ] T041 [US2] Test login flow independently (manual)
+- [x] T041 [US2] Test login flow independently (manual)
   - ✅ Valid login succeeds and redirects to /tasks
   - ✅ Invalid credentials show error
   - ✅ Missing email shows "Email is required"
@@ -217,14 +217,14 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 3
 
-- [ ] T042 [US3] Create useTasks hook (frontend/src/hooks/useTasks.ts)
+- [x] T042 [US3] Create useTasks hook (frontend/src/hooks/useTasks.ts)
   - Fetch tasks from GET /api/tasks
   - Cache tasks in state
   - Handle loading and error states
   - Provide methods: fetchTasks, createTask, updateTask, deleteTask, toggleTaskComplete
   - Reference: @specs/1-frontend-phase-ii/data-model.md (TasksContextType)
 
-- [ ] T043 [US3] Create TaskList component (frontend/src/components/tasks/TaskList.tsx)
+- [x] T043 [US3] Create TaskList component (frontend/src/components/tasks/TaskList.tsx)
   - Display all tasks in list format
   - Show task title, description, completion status
   - Map over tasks array and render TaskItem for each
@@ -232,7 +232,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Empty state when no tasks: "No tasks yet. Create one to get started!"
   - Reference: @specs/1-frontend-phase-ii/spec.md scenarios 1, 5, 6
 
-- [ ] T044 [US3] Create TaskItem component (frontend/src/components/tasks/TaskItem.tsx)
+- [x] T044 [US3] Create TaskItem component (frontend/src/components/tasks/TaskItem.tsx)
   - Checkbox for completion status
   - Task title
   - Task description (if provided)
@@ -241,14 +241,14 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Visual distinction for completed tasks (strikethrough, opacity, or color)
   - Reference: @specs/1-frontend-phase-ii/spec.md scenarios 2, 3, 4
 
-- [ ] T045 [US3] Create tasks page (frontend/src/app/(protected)/tasks/page.tsx)
+- [x] T045 [US3] Create tasks page (frontend/src/app/(protected)/tasks/page.tsx)
   - Protected route (requires authentication)
   - Display Header with logout button
   - Display "Create Task" button
   - Render TaskList component
   - Reference: @specs/1-frontend-phase-ii/plan.md (Project Structure)
 
-- [ ] T046 [US3] Implement mark task complete/incomplete (frontend/src/components/tasks/TaskItem.tsx)
+- [x] T046 [US3] Implement mark task complete/incomplete (frontend/src/components/tasks/TaskItem.tsx)
   - Click checkbox to toggle completed status
   - Optimistic UI update (update immediately, confirm with API)
   - PATCH /api/tasks/{id}/complete with new status
@@ -256,7 +256,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Revert optimistic update on error
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 2
 
-- [ ] T047 [US3] Implement delete task (frontend/src/components/tasks/TaskItem.tsx)
+- [x] T047 [US3] Implement delete task (frontend/src/components/tasks/TaskItem.tsx)
   - Delete button removes task from list
   - Optimistic delete (remove immediately)
   - DELETE /api/tasks/{id}
@@ -264,13 +264,13 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Show error message if delete fails (revert optimistic delete)
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 3
 
-- [ ] T048 [US3] Create Header component with logout (frontend/src/components/layout/Header.tsx)
+- [x] T048 [US3] Create Header component with logout (frontend/src/components/layout/Header.tsx)
   - Display user email or "Welcome" message
   - Logout button that clears auth and redirects to /login
   - Responsive layout
   - Reference: @specs/1-frontend-phase-ii/spec.md (FR-020)
 
-- [ ] T049 [US3] Test tasks dashboard independently (manual)
+- [x] T049 [US3] Test tasks dashboard independently (manual)
   - ✅ Tasks page displays all user's tasks
   - ✅ Empty state shown when no tasks
   - ✅ Loading spinner visible while fetching
@@ -294,7 +294,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 4
 
-- [ ] T050 [US4] Create CreateTaskModal component (frontend/src/components/tasks/CreateTaskModal.tsx)
+- [x] T050 [US4] Create CreateTaskModal component (frontend/src/components/tasks/CreateTaskModal.tsx)
   - Modal with title "Create Task"
   - Title input field (required)
   - Description textarea (optional)
@@ -304,14 +304,14 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Submit button disabled during loading with spinner
   - Reference: @specs/1-frontend-phase-ii/spec.md scenarios 1-6
 
-- [ ] T051 [US4] Add form validation to CreateTaskModal (frontend/src/components/tasks/CreateTaskModal.tsx)
+- [x] T051 [US4] Add form validation to CreateTaskModal (frontend/src/components/tasks/CreateTaskModal.tsx)
   - Title required: "Task title is required"
   - Title non-empty (trim whitespace)
   - Description length check (max 2000 chars)
   - Real-time validation feedback
   - Reference: @specs/1-frontend-phase-ii/data-model.md (Create Task Validation)
 
-- [ ] T052 [US4] Integrate CreateTaskModal into TaskList (frontend/src/components/tasks/TaskList.tsx)
+- [x] T052 [US4] Integrate CreateTaskModal into TaskList (frontend/src/components/tasks/TaskList.tsx)
   - "Create Task" button opens modal
   - Modal state managed in TaskList
   - On form submit: call useTasks.createTask()
@@ -320,20 +320,20 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Show error message on failure
   - Reference: @specs/1-frontend-phase-ii/contracts/task-endpoints.md (POST /api/tasks)
 
-- [ ] T053 [US4] Implement create task API integration (frontend/src/hooks/useTasks.ts)
+- [x] T053 [US4] Implement create task API integration (frontend/src/hooks/useTasks.ts)
   - Call apiClient.post('/api/tasks', { title, description })
   - Handle 201 response (add task to state)
   - Handle 400 response (validation error)
   - Show success message on creation
   - Reference: @specs/1-frontend-phase-ii/contracts/task-endpoints.md
 
-- [ ] T054 [US4] Add loading state to CreateTaskModal (frontend/src/components/tasks/CreateTaskModal.tsx)
+- [x] T054 [US4] Add loading state to CreateTaskModal (frontend/src/components/tasks/CreateTaskModal.tsx)
   - Submit button disabled during POST request
   - Loading spinner on button
   - Form fields disabled during submission
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 6
 
-- [ ] T055 [US4] Test create task independently (manual)
+- [x] T055 [US4] Test create task independently (manual)
   - ✅ Create Task button opens modal
   - ✅ Form validation shows errors (empty title, etc.)
   - ✅ Valid submission creates task and adds to list
@@ -357,7 +357,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 5
 
-- [ ] T056 [US5] Create EditTaskModal component (frontend/src/components/tasks/EditTaskModal.tsx)
+- [x] T056 [US5] Create EditTaskModal component (frontend/src/components/tasks/EditTaskModal.tsx)
   - Modal with title "Edit Task"
   - Pre-fill title and description from existing task
   - Title input field (required)
@@ -368,13 +368,13 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Save button disabled during loading with spinner
   - Reference: @specs/1-frontend-phase-ii/spec.md scenarios 1-5
 
-- [ ] T057 [US5] Add form validation to EditTaskModal (frontend/src/components/tasks/EditTaskModal.tsx)
+- [x] T057 [US5] Add form validation to EditTaskModal (frontend/src/components/tasks/EditTaskModal.tsx)
   - Title required: "Task title is required"
   - Title non-empty (trim whitespace)
   - Description length check (max 2000 chars)
   - Reference: @specs/1-frontend-phase-ii/data-model.md (Edit Task Validation)
 
-- [ ] T058 [US5] Integrate EditTaskModal into TaskItem (frontend/src/components/tasks/TaskItem.tsx)
+- [x] T058 [US5] Integrate EditTaskModal into TaskItem (frontend/src/components/tasks/TaskItem.tsx)
   - Edit button opens modal with current task data
   - Modal state managed in TaskItem
   - On form submit: call useTasks.updateTask(id, updates)
@@ -383,7 +383,7 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Show error message on failure
   - Reference: @specs/1-frontend-phase-ii/contracts/task-endpoints.md (PUT /api/tasks/{id})
 
-- [ ] T059 [US5] Implement edit task API integration (frontend/src/hooks/useTasks.ts)
+- [x] T059 [US5] Implement edit task API integration (frontend/src/hooks/useTasks.ts)
   - Call apiClient.put(`/api/tasks/${id}`, updates)
   - Handle 200 response (update task in state)
   - Handle 400 response (validation error)
@@ -391,13 +391,13 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
   - Show success message on update
   - Reference: @specs/1-frontend-phase-ii/contracts/task-endpoints.md
 
-- [ ] T060 [US5] Add loading state to EditTaskModal (frontend/src/components/tasks/EditTaskModal.tsx)
+- [x] T060 [US5] Add loading state to EditTaskModal (frontend/src/components/tasks/EditTaskModal.tsx)
   - Save button disabled during PUT request
   - Loading spinner on button
   - Form fields disabled during submission
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 5
 
-- [ ] T061 [US5] Test edit task independently (manual)
+- [x] T061 [US5] Test edit task independently (manual)
   - ✅ Edit button opens modal with current data
   - ✅ Form validation shows errors (empty title, etc.)
   - ✅ Valid submission updates task
@@ -421,25 +421,25 @@ description: "Actionable implementation tasks for Phase II Todo Frontend"
 
 ### Implementation for User Story 6
 
-- [ ] T062 [US6] Implement logout function (frontend/src/lib/auth.ts)
+- [x] T062 [US6] Implement logout function (frontend/src/lib/auth.ts)
   - Clear user from auth context
   - Clear token from cookie
   - POST /api/auth/logout (optional, for server cleanup)
   - Redirect to /login page
   - Reference: @specs/1-frontend-phase-ii/contracts/auth-endpoints.md (POST /api/auth/logout)
 
-- [ ] T063 [US6] Add logout button to Header (frontend/src/components/layout/Header.tsx)
+- [x] T063 [US6] Add logout button to Header (frontend/src/components/layout/Header.tsx)
   - Button labeled "Logout"
   - Calls logout function on click
   - Confirmation optional (depends on UX preference)
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 1
 
-- [ ] T064 [US6] Verify protected routes on logout (frontend/src/components/auth/ProtectedRoute.tsx)
+- [x] T064 [US6] Verify protected routes on logout (frontend/src/components/auth/ProtectedRoute.tsx)
   - After logout, accessing /tasks redirects to /login
   - Cannot access protected routes without valid token
   - Reference: @specs/1-frontend-phase-ii/spec.md scenario 2
 
-- [ ] T065 [US6] Test logout independently (manual)
+- [x] T065 [US6] Test logout independently (manual)
   - ✅ Logout button clears session
   - ✅ Redirect to /login
   - ✅ Cannot access /tasks after logout
