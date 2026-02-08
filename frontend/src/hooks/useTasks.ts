@@ -1,9 +1,10 @@
-// @specs/1-frontend-phase-ii/spec.md - useTasks hook
-// User Story 3: Tasks dashboard
+// useTasks hook for Better Auth integration
+// Updated to work with token-based authentication
 
 'use client';
 
 import { useState, useCallback } from 'react';
+import { useAuth } from './useAuth'; // Import useAuth hook to get user info
 import { apiClient } from '@/lib/api';
 import {
   Task,
@@ -18,9 +19,18 @@ import {
  * Provides methods to fetch, create, update, delete, and toggle task completion
  */
 export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError: () => void } => {
+  const { user } = useAuth(); // Get the authenticated user
   const [tasks, setTasks] = useState<Task[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  // Helper function to get user ID
+  const getUserId = useCallback((): string => {
+    if (!user || !user.id) {
+      throw new Error('User not authenticated or user ID not available');
+    }
+    return user.id;
+  }, [user]);
 
   /**
    * Fetch all tasks for the authenticated user
@@ -30,7 +40,9 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     setError(null);
 
     try {
-      const response = await apiClient.get<ListTasksResponse>('/api/tasks');
+      // Use the user ID from the auth context
+      const userId = getUserId();
+      const response = await apiClient.get<ListTasksResponse>(`/api/${userId}/tasks`);
       setTasks(response.tasks || []);
     } catch (err: any) {
       const errorMessage = err?.message || 'Failed to fetch tasks';
@@ -39,7 +51,7 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     } finally {
       setIsLoading(false);
     }
-  }, []);
+  }, [getUserId]);
 
   /**
    * Create a new task
@@ -48,7 +60,8 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     setError(null);
 
     try {
-      const response = await apiClient.post<{ task: Task }>('/api/tasks', data);
+      const userId = getUserId();
+      const response = await apiClient.post<{ task: Task }>(`/api/${userId}/tasks`, data);
       const newTask = response.task;
 
       // Add to local state
@@ -60,7 +73,7 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
       setError(errorMessage);
       throw err;
     }
-  }, []);
+  }, [getUserId]);
 
   /**
    * Update an existing task
@@ -69,7 +82,8 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     setError(null);
 
     try {
-      const response = await apiClient.put<{ task: Task }>(`/api/tasks/${id}`, data);
+      const userId = getUserId();
+      const response = await apiClient.put<{ task: Task }>(`/api/${userId}/tasks/${id}`, data);
       const updatedTask = response.task;
 
       // Update local state
@@ -87,7 +101,7 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
 
       throw err;
     }
-  }, []);
+  }, [getUserId]);
 
   /**
    * Delete a task
@@ -96,7 +110,8 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     setError(null);
 
     try {
-      await apiClient.delete(`/api/tasks/${id}`);
+      const userId = getUserId();
+      await apiClient.delete(`/api/${userId}/tasks/${id}`);
 
       // Remove from local state
       setTasks((prev) => prev.filter((task) => task.id !== id));
@@ -110,7 +125,7 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
 
       throw err;
     }
-  }, []);
+  }, [getUserId]);
 
   /**
    * Toggle task completion status
@@ -119,7 +134,8 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
     setError(null);
 
     try {
-      const response = await apiClient.patch<{ task: Task }>(`/api/tasks/${id}/complete`, {
+      const userId = getUserId();
+      const response = await apiClient.patch<{ task: Task }>(`/api/${userId}/tasks/${id}/complete`, {
         completed,
       });
       const updatedTask = response.task;
@@ -138,7 +154,7 @@ export const useTasks = (): Omit<TasksContextType, 'clearError'> & { clearError:
 
       throw err;
     }
-  }, []);
+  }, [getUserId]);
 
   /**
    * Clear error message

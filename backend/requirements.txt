@@ -1,0 +1,12 @@
+fastapi
+sqlmodel
+pydantic
+pydantic-settings
+uvicorn[standard]
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+python-dotenv
+pytest
+httpx

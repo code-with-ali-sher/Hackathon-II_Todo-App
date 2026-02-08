@@ -56,7 +56,8 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
     },
     ref
   ) => {
-    const inputId = id || `input-${Math.random()}`;
+    // Use the provided id or generate a consistent one
+    const inputId = id || undefined;
 
     // Input classes with error state
     const inputClasses = `

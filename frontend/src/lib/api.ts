@@ -7,14 +7,27 @@ import { ApiClientConfig, ApiError } from '@/types/api';
  * Global auth state for token management
  * This will be enhanced when AuthContext is created
  */
-let authToken: string | null = null;
 let onUnauthorized: (() => void) | null = null;
+
+/**
+ * Get auth token from localStorage
+ */
+const getAuthToken = (): string | null => {
+  if (typeof window !== 'undefined') {
+    return localStorage.getItem('auth_token');
+  }
+  return null;
+};
 
 /**
  * Set auth token globally
  */
 export const setAuthToken = (token: string | null) => {
-  authToken = token;
+  if (typeof window !== 'undefined' && token) {
+    localStorage.setItem('auth_token', token);
+  } else if (typeof window !== 'undefined') {
+    localStorage.removeItem('auth_token');
+  }
 };
 
 /**
@@ -78,8 +91,9 @@ class ApiClient {
       ...customHeaders,
     };
 
-    if (authToken) {
-      headers['Authorization'] = `Bearer ${authToken}`;
+    const token = getAuthToken();
+    if (token) {
+      headers['Authorization'] = `Bearer ${token}`;
     }
 
     return headers;
